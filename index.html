@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITALINESTOQUE</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <button id="menu-toggle">☰</button>
+        </div>
+
+        <nav>
+            <a href="#" class="active">
+                📊<span>Dashboard</span>
+            </a>
+            <a href="#">
+                📦<span>Produtos</span>
+            </a>
+            <a href="#">
+                📥<span>Entradas</span>
+            </a>
+            <a href="#">
+                📤<span>Saídas</span>
+            </a>
+            <a href="#">
+                📄<span>Relatórios</span>
+            </a>
+            <a href="#">
+                🔔<span>Alertas</span>
+            </a>
+            <a href="#">
+                ⚙️<span>Configurações</span>
+            </a>
+        </nav>
+
+        <div class="user">
+            <div class="avatar">
+                IE
+        </div>
+
+        <div>
+            <strong>Simone</strong>
+            <p>Administrador</p>
+        </div>
+        </div>
+
+    </aside>
+
+    <main class="content">
+
+        <header class="topbar">
+            <h1>ITALINESTOQUE</h1>
+            <div class="topbar-right">
+                <span id="current-date">18 de julho de 2026</span>
+                <button id="theme-toggle">🌙</button>
+            </div>
+        </header>
+
+        <section class="cards">
+            <div class="card">
+                <h3>Produtos Cadastrados</h3>
+                <h2>28</h2>
+            </div>
+
+            <div class="card">
+                <h3>Itens em Estoque</h3>
+                <h2>342</h2>
+            </div>
+
+            <div class="card">
+                <h3>Estoque Baixo</h3>
+                <h2>14</h2>
+            </div>
+
+            <div class="card">
+                <h3>Movimentações Hoje</h3>
+                <h2>14</h2>
+            </div>
+        </section>
+
+        <section class="dashboard-grid">
+            <section class="painel low-stock">
+                <h2>⚠ Estoque Baixo</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Produto</th>
+                            <th>Qtd.</th>
+                            <th>Mínimo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Mussarela</td>
+                            <td>1 Kg</td>
+                            <td>2 Kg</td>
+                        </tr>
+                        <tr>
+                            <td>Tomate</td>
+                            <td>3 un.</td>
+                            <td>8 un.</td>
+                        </tr>
+                        <tr>
+                            <td>Presunto</td>
+                            <td>500 g</td>
+                            <td>1 Kg</td>
+                        </tr>
+                    </tbody>
+                </table>  
+            </section>
+            <section class="painel recent-movements">
+                <h2>🔄 Movimentações Recentes</h2>
+
+                <ul>
+                    <li>⬆ Entrada - Queijo Mussarela (+2 Kg)</li>
+                    <li>⬇ Saída - Tomate (-3 un.)</li>
+                    <li>⬆ Entrada - Refrigerante (+24 un.)</li>
+                    <li>⬇ Saída - Creme Culinário (-10 un.)</li>
+                </ul>
+            </section>
+        </section>
+        <section class="painel grafico">
+            <h2>📊 Resumo do Estoque</h2>
+            <canvas id="estoqueChart"></canvas>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
